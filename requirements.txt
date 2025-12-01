@@ -1,0 +1,9 @@
+### **2. requirements.txt**
+*Create a file named `requirements.txt`.*
+
+```text
+google-generativeai
+pandas
+numpy
+scikit-learn
+xgboost
